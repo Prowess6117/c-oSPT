@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102f28" />
+    <meta
+      name="description"
+      content="Prepara y documenta casos de mallas de puesta a tierra en un espacio de trabajo local."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>MallaTierra · Vista general</title>
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./editor.css" />
+  </head>
+  <body>
+    <a href="#content" class="skip">Saltar al contenido</a>
+    <button class="scrim" id="scrim" hidden aria-label="Cerrar menú"></button>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#resumen" aria-label="MallaTierra, vista general"
+        ><img src="./mark.svg" width="39" height="39" alt="" /><span
+          >Malla<span>Tierra</span></span
+        ></a
+      >
+      <div class="side-inner">
+        <nav aria-label="Navegación principal">
+          <p class="side-label">Espacio de trabajo</p>
+          <a href="#resumen" data-page="resumen"
+            ><i data-icon="overview"></i>Vista general</a
+          >
+          <a href="#datos" data-page="datos"
+            ><i data-icon="sliders"></i>Datos del caso</a
+          >
+          <a href="#geometria" data-page="geometria"
+            ><i data-icon="cube"></i>Geometría</a
+          >
+          <a href="#verificaciones" data-page="verificaciones"
+            ><i data-icon="shield"></i>Verificaciones</a
+          >
+          <div class="side-rule"></div>
+          <p class="side-label">Documentación</p>
+          <a href="#referencias" data-page="referencias"
+            ><i data-icon="book"></i>Referencias</a
+          >
+        </nav>
+        <div class="side-bottom">
+          <div class="local-icon"><i data-icon="monitor"></i></div>
+          <div>
+            <strong>Sesión local</strong
+            ><small>Datos en este dispositivo</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button
+          class="icon-btn mobile-nav"
+          id="menu-button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="sidebar"
+        >
+          <i data-icon="menu"></i>
+        </button>
+        <div class="project-breadcrumb">
+          <i data-icon="folder"></i><span>Proyecto</span
+          ><span class="slash">/</span>
+        </div>
+        <div class="project-switch">
+          <button
+            class="switch-button"
+            id="project-toggle"
+            aria-expanded="false"
+            aria-controls="project-menu"
+          >
+            <span id="project-name">Caso de ejemplo</span
+            ><i data-icon="chevron"></i>
+          </button>
+          <div class="menu-pop" id="project-menu" hidden>
+            <button data-action="new">
+              <i data-icon="plus"></i>Nuevo caso vacío</button
+            ><button data-action="project">
+              <i data-icon="pencil"></i>Editar identificación</button
+            ><button data-action="sample">
+              <i data-icon="flask"></i>Abrir ejemplo
+            </button>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="button neutral" id="import">
+            <i data-icon="upload"></i><span>Importar</span></button
+          ><button class="button primary" id="export">
+            <i data-icon="download"></i><span>Exportar caso</span>
+          </button>
+        </div>
+        <input
+          id="import-file"
+          type="file"
+          accept=".json,application/json"
+          hidden
+        />
+      </header>
+      <main id="content" tabindex="-1"></main>
+    </div>
+    <dialog id="editor"></dialog>
+    <dialog id="confirm-dialog" class="confirm-dialog">
+      <h2>¿Reemplazar el caso actual?</h2>
+      <p>
+        Hay cambios en esta sesión. Puedes exportar una copia antes de abrir
+        otro caso.
+      </p>
+      <div>
+        <button class="button neutral" id="keep-case" autofocus>
+          Volver al caso</button
+        ><button class="button primary" id="replace-case">Reemplazar</button>
+      </div>
+    </dialog>
+    <div role="status" aria-live="polite" id="toast" class="toast" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

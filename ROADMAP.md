@@ -1,8 +1,8 @@
 # ROADMAP — MallaTierra
 
-> **Versión:** 0.5 — cierre documental condicionado de etapa 0, con respaldo inmutable y riesgos aceptados.  
+> **Versión 0.6.** Inicio del prototipo de etapa 2.
 > **Documento rector:** [README.md](./README.md). Bitácora: [AVANCE.md](./AVANCE.md). Respaldo: [BACKUP_DOCUMENTAL.md](./BACKUP_DOCUMENTAL.md).  
-> **Estado global:** etapa 0 **CERRADA DOCUMENTALMENTE CON EXCEPCIONES DE SEGURIDAD**; etapa 1 CERRADA como estudio documental acotado; etapas 2–10 SIN INICIAR. Sin motor implementado ni validado.  
+> **Estado global.** La etapa 0 cerró documentalmente con excepciones de seguridad y la etapa 1 cerró como estudio documental acotado. La etapa 2 está en curso. Las etapas 3–10 y el motor eléctrico siguen pendientes.
 > **Orden:** las etapas se cierran con evidencia, no solo con código. **La etapa 10, optimizador del diseño físico, es la última.**
 
 ## Cómo usar este roadmap
@@ -16,14 +16,14 @@
 
 ### Registro de avance (actualización manual)
 
-| Campo | Valor inicial |
+| Campo | Estado actual |
 |---|---|
-| Etapa activa | Ninguna en ejecución; **próxima etapa 2 (NO INICIADA)** |
-| Última revisión | 2026-11-17 — cierre documental condicionado de etapa 0 |
+| Etapa activa | **2, en curso.** Modelo de entradas e interfaz local. |
+| Última revisión | 2026-12-05 — inicio del prototipo de captura de antecedentes |
 | Entregables iniciales | `README.md`, `ROADMAP.md` y `AVANCE.md` en GitHub público (documentación de planificación) |
-| Bloqueo principal | Ningún bloqueo para **continuar la planificación a etapa 2**. Persisten excepciones SEC-00-01/04 de seguridad que deben vigilarse y atenderse antes de distribuir una aplicación. Motor inexistente. |
+| Bloqueo principal | Las excepciones SEC-00-01/04 siguen pendientes de revisión antes de distribuir una aplicación. El prototipo cubre la captura de antecedentes. |
 | Otra decisión pendiente | Licencia beta restrictiva definida; claves no implementadas. Privacidad del correo y protección de main aplazadas por decisión del propietario, sin mitigación técnica. |
-| Próximo paso | Etapa 2: especificar modelo de datos/entradas y validaciones del motor; no confundir cierre documental con seguridad verificada. Controlar riesgos del BACKUP_DOCUMENTAL. |
+| Próximo paso | Contrastar las entradas, unidades y procedencias del prototipo con el catálogo técnico y revisar los casos de prueba que falten. |
 
 ## Etapa 0 — Definición, repositorio y seguridad de base
 
@@ -96,11 +96,13 @@ Se publicó y cotejó en `main` el [conocimiento consolidado](./docs/estudios/CO
 
 **Condiciones de cierre y exclusiones:** las ecuaciones candidatas están referidas y restringidas; el uso de suelo estratificado, reticulados desiguales, GIS, cercos, tensiones transferidas o retorno de corriente complejo queda **fuera del subalcance v1/no evaluable** hasta una ampliación estudiada y validada. En la etapa 5 cada función requerirá **validación independiente**; reproducir el texto IEEE no equivale a validarla. No modificar tablas editoriales para encubrir incoherencias.
 
-**Secuencia de continuidad obligatoria:** cerrar primero **las cinco tareas abiertas de etapa 0** (seguridad, privacidad, alcance formal, control de cambios y decisiones tecnológicas). Solo después avanzar a etapa 2. El optimizador físico permanece etapa 10.
+**Secuencia registrada al cierre del estudio.** En ese hito quedaban cinco tareas abiertas de etapa 0. Su cierre documental posterior y las excepciones aceptadas constan en [BACKUP_DOCUMENTAL.md](./BACKUP_DOCUMENTAL.md). El optimizador físico permanece en la etapa 10.
 
 ## Etapa 2 — Modelo de datos, flujo y prototipo mínimo
 
 **Objetivo:** diseñar los datos sin confundir mediciones, hipótesis y resultados.
+
+**En curso desde el 2026-12-05.** El primer prototipo reúne la interfaz estática en `web/`, casos ficticios y pruebas del modelo de entradas que se ejecutan con `node --test`. Los criterios siguientes requieren una revisión del conjunto antes de cerrar la etapa.
 
 - [ ] Definir unidades y convenciones: `m`, `Ω·m`, `Ω`, `A`, `kA`, `s`, `mm²`, `V`, entre otras pertinentes.
 - [ ] Catalogar entradas obligatorias, opcionales y calculadas; identificar las que deben bloquear el cálculo si faltan.
@@ -269,7 +271,7 @@ Se publicó y cotejó en `main` el [conocimiento consolidado](./docs/estudios/CO
 | D-01 | Edición/correcciones de IEEE Std 80 | **IDENTIFICADA PARA ESTUDIO** | IEEE Std 80-2013/Cor1-2015; vigencia del caso específico y erratas adicionales deben verificarse |
 | D-02 | Primer tipo de instalación objetivo | **DEFINIDO PARA V0.1** | [Alcance restringido](./docs/ETAPA0_ALCANCE_INICIAL.md); sin conclusión general de seguridad |
 | D-03 | Procedimiento y entradas de resistividad | **PENDIENTE** | Definir desde IP2Win/Excel y estudio técnico |
-| D-04 | Lenguaje/framework/UI | **PENDIENTE** | Comparar soluciones simples, offline y seguras |
+| D-04 | Lenguaje/framework/UI | **PARCIAL** | Interfaz estática en el prototipo. Queda por evaluar la instalación como PWA y su funcionamiento sin conexión. |
 | D-05 | Persistencia de casos y cifrado | **PENDIENTE** | Evaluar modelo de amenazas y flujo de archivos |
 | D-06 | Alojamiento en GitHub Pages | **CONDICIONAL** | Solo tras auditoría de etapa 9 |
 | D-07 | Alcance de optimización geométrica | **PENDIENTE** | Depende del motor y dominio de fórmulas ya validados |

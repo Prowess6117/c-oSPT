@@ -2,8 +2,8 @@
 
 > **Proyecto / repositorio:** [c-oSPT](https://github.com/Prowess6117/c-oSPT)  
 > **Nombre funcional provisional:** MallaTierra  
-> **Última actualización:** 2026-11-17  
-> **Etapa activa:** etapa 0 **CERRADA DOCUMENTALMENTE CON EXCEPCIONES REGISTRADAS**; próxima etapa 2, **NO INICIADA**.  
+> Actualizado el **2026-12-05**.
+> **Etapa 2 en curso.** La etapa 0 cerró documentalmente con excepciones de seguridad registradas.
 > **Etapa 1 — estudio normativo:** CERRADA DOCUMENTALMENTE (solo subalcance de método definido; no motor ni validación integral)  
 > **Cálculos del motor implementados y validados:** NINGUNO; únicamente pruebas matemáticas exploratorias externas al motor  
 > **Naturaleza del documento:** síntesis de continuidad; no es una transcripción completa del chat. Ver [BACKUP_DOCUMENTAL.md](./BACKUP_DOCUMENTAL.md) para recuperar la línea base y las excepciones.
@@ -175,9 +175,13 @@ El flujo funcional previsto es: antecedente de resistividad (inicialmente analiz
 
 **Dictamen:** **8/8 tareas registradas** como resueltas/documentadas o exceptuadas expresamente; etapa 0 **cerrada para planificación**, pero su **criterio original de seguridad no está demostrado íntegramente**. Antes de distribuir una herramienta de ingeniería operativa deberán revisarse las excepciones y condiciones técnicas de seguridad.
 
+## Inicio de la etapa 2 — 2026-12-05
+
+El prototipo separa el registro de antecedentes de la futura evaluación eléctrica. La interfaz estática se encuentra en `web/`. Los ejemplos utilizan datos ficticios y el modelo se prueba con `node --test` desde la raíz del repositorio. El cierre de esta etapa requiere revisar el catálogo de entradas, las convenciones de unidades, la procedencia y los casos faltantes frente a los criterios del ROADMAP. El desarrollo y la validación del motor siguen pendientes.
+
 ## 8. Próximos pasos (máximo cinco)
 
-1. **Comenzar etapa 2** solo con definición de datos, unidades, contratos, estados de validez y reglas de bloqueo; aún no hay motor validado.
+1. **Continuar la etapa 2.** Contrastar los campos y avisos de la interfaz con el catálogo técnico, comprobar los datos faltantes y ampliar las pruebas del modelo.
 2. Mantener vigente el alcance limitado de subestaciones exteriores CA, suelo uniforme justificado y reticulado regular; no usar estudio de etapa 1 como certificación del motor.
 3. Antes de cualquier distribución ejecutable, revisar riesgos **SEC-00-01/04** documentados en [BACKUP_DOCUMENTAL](./BACKUP_DOCUMENTAL.md), incluida privacidad del correo, protección de `main`, secret scanning y límites de licenciamiento en cliente web.
 4. Mantener licencia beta reservada con autorización educativa/personal y permiso escrito comercial; claves futuras sin implementar, nunca secretas en repositorio.
@@ -211,7 +215,7 @@ Siguiente acción concreta:
 
 ## 10. Ficha corta para abrir un nuevo chat
 
-> Trabajaremos en el proyecto **c-oSPT**, repositorio público: https://github.com/Prowess6117/c-oSPT. Lee primero **README.md**, **ROADMAP.md** y **AVANCE.md** en la rama `main`. Se desarrolla una PWA personal, local-first, para calcular y verificar mallas de puesta a tierra mediante procedimientos verificables de **IEEE Std 80** y normativa chilena aplicable, con informe técnico auditable. Los datos de proyectos reales no se publican. Resistividad: inicialmente IP2Win/alternativa y contraste Excel. **Etapa 0 cerrada documentalmente CON EXCEPCIONES SEC-00-01/04**; **etapa 1 cerrada documentalmente solo para el subalcance de suelo uniforme y mallas regulares** al 2026-11-17. **Próxima etapa 2 NO INICIADA**. PDFs de IEEE80-2013/Cor1-2015, IEEE81-2012, RIC06 y RPTD06 recibidos sin publicar; usar matriz/acta en `docs/estudios/`, mantener etapa 0 abierta y no declarar validación del motor. El **optimizador de dimensiones y reticulado** es la última etapa. No marcar tareas como concluidas sin evidencia. Registrar cambios y actualizar AVANCE/ROADMAP al cerrar cada sesión importante.
+> Trabajaremos en el proyecto **c-oSPT**, repositorio público: https://github.com/Prowess6117/c-oSPT. Lee **README.md**, **ROADMAP.md** y **AVANCE.md** en la rama correspondiente al prototipo de etapa 2. Se desarrolla una PWA personal, local-first, para calcular y verificar mallas de puesta a tierra mediante procedimientos verificables de **IEEE Std 80** y normativa chilena aplicable, con informe técnico auditable. Los datos de proyectos reales no se publican. Resistividad: inicialmente IP2Win/alternativa y contraste Excel. **Etapa 0 cerrada documentalmente CON EXCEPCIONES SEC-00-01/04**; **etapa 1 cerrada documentalmente solo para el subalcance de suelo uniforme y mallas regulares** al 2026-11-17. **Etapa 2 en curso desde el 2026-12-05.** El prototipo local de `web/` se centra en el registro de antecedentes. PDFs de IEEE80-2013/Cor1-2015, IEEE81-2012, RIC06 y RPTD06 recibidos sin publicar; usar matriz/acta en `docs/estudios/`, consultar las excepciones vigentes de la etapa 0 y mantener documentada la validación pendiente del motor. El **optimizador de dimensiones y reticulado** es la última etapa. No marcar tareas como concluidas sin evidencia. Registrar cambios y actualizar AVANCE/ROADMAP al cerrar cada sesión importante.
 
 ---
 

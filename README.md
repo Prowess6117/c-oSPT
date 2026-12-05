@@ -1,9 +1,21 @@
 # MallaTierra — Diseño y verificación de mallas de puesta a tierra
 
-> **Estado:** etapa 0 cerrada **documentalmente con excepciones de seguridad registradas**; etapa 1 cerrada como estudio documental acotado; motor todavía sin implementar ni validar.  
+> **Etapa 2 en curso.** Prototipo local para registrar antecedentes. La etapa 0 cerró documentalmente con excepciones de seguridad y la etapa 1 cubrió un estudio documental acotado. El motor eléctrico sigue pendiente.
 > **Uso previsto:** herramienta personal de apoyo a la ingeniería eléctrica en Chile.  
 > **Documentos complementarios:** [ROADMAP.md](./ROADMAP.md) (plan), [AVANCE.md](./AVANCE.md) (continuidad) y [BACKUP_DOCUMENTAL.md](./BACKUP_DOCUMENTAL.md) (punto de recuperación de etapa 0).  
 > **Nombre «MallaTierra»:** provisional; podrá cambiarse sin alterar el alcance.
+
+## Probar el prototipo de etapa 2
+
+La interfaz estática de `web/` permite trabajar con antecedentes de un expediente en el navegador. Los ejemplos utilizan datos ficticios. Los avisos del formulario indican qué información falta o requiere revisión. La evaluación eléctrica corresponde a una etapa posterior.
+
+Desde la raíz del repositorio, sirve la interfaz en tu equipo con Python 3 y abre `http://127.0.0.1:8000/` en el navegador.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory web
+```
+
+Para ejecutar las pruebas del modelo de datos, usa `node --test` desde la raíz del repositorio. Estas pruebas comprueban el tratamiento de las entradas. La validación independiente de las ecuaciones se documentará cuando exista el motor.
 
 ## 1. Propósito
 
